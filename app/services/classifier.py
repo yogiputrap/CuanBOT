@@ -1,5 +1,5 @@
 from typing import Optional
-from app.schemas import TransactionData
+from ..schemas import TransactionData
 
 
 class NBClassifier:
