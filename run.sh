@@ -3,7 +3,7 @@
 case "$1" in
     streamlit)
         echo "🚀 Starting Streamlit app..."
-        streamlit run app/app.py
+        streamlit run streamlit_app.py
         ;;
     telegram)
         echo "🤖 Starting Telegram bot..."

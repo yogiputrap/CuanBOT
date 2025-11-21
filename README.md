@@ -57,7 +57,11 @@ DB_PATH=./cuanbot.db
 ### 2. Jalankan Streamlit (Local)
 
 ```bash
-streamlit run app/app.py
+# Cara 1: Menggunakan wrapper (recommended)
+streamlit run streamlit_app.py
+
+# Cara 2: Menggunakan run.sh
+./run.sh streamlit
 ```
 
 Akses: `http://localhost:8501`

@@ -3,7 +3,7 @@ import json
 import google.generativeai as genai
 from datetime import datetime
 from typing import Optional
-from app.schemas import DualOutput, BackendPayload
+from .schemas import DualOutput, BackendPayload
 
 
 class GeminiClient:

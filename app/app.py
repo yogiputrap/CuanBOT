@@ -4,12 +4,12 @@ import streamlit as st
 from datetime import datetime
 from dotenv import load_dotenv
 
-from app.llm_client import GeminiClient
-from app.storage.repo import transaction_repo
-from app.services.classifier import nb_classifier
-from app.services.forecast import arima_forecaster
-from app.services.anomaly import anomaly_detector
-from app.schemas import BackendPayload, DualOutput
+from .llm_client import GeminiClient
+from .storage.repo import transaction_repo
+from .services.classifier import nb_classifier
+from .services.forecast import arima_forecaster
+from .services.anomaly import anomaly_detector
+from .schemas import BackendPayload, DualOutput
 
 load_dotenv()
 
